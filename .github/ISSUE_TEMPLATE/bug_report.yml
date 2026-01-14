@@ -1,0 +1,64 @@
+name: "Bug report"
+description: Report a defect or unexpected behavior
+title: "bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report an issue.
+
+        Tip: if this is a question, please use Discussions instead.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What happened and what did you expect?
+      placeholder: "A clear and concise description of the bug."
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction steps
+      description: Minimal, exact steps to reproduce the problem.
+      placeholder: |
+        1. dotnet --info
+        2. dotnet run -c Release --project ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      placeholder: "What you expected to happen."
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      placeholder: "What actually happened (include error messages/logs)."
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Runtime/OS details to reproduce.
+      placeholder: |
+        - OS:
+        - dotnet --list-sdks:
+        - CPU:
+        - RAM:
+    validations:
+      required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Screenshots, links, benchmark JSON outputs, etc.
+      placeholder: "Anything else that might help."
+    validations:
+      required: false

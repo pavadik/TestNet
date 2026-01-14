@@ -1,0 +1,29 @@
+# Ignore user/docs scratch folder
+DocsInfo/
+
+# Build outputs
+**/bin/
+**/obj/
+
+# User-specific files
+**/*.user
+**/*.suo
+**/*.userosscache
+**/*.sln.docstates
+
+# VS / VS Code
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Benchmark artifacts (keep folder, ignore generated result files)
+BenchmarkResults/*.json
+BenchmarkResults/*.csv
+BenchmarkResults/*.md
+
+# Dotnet tool restore / local settings
+**/.config/
